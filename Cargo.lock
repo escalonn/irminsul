@@ -519,7 +519,7 @@ dependencies = [
 [[package]]
 name = "auto-artifactarium"
 version = "1.4.0"
-source = "git+https://github.com/tawan475/auto-artifactarium#344db64249096a2aab49c3ba8a8a33c6d7aefe5f"
+source = "git+https://github.com/tawan475/auto-artifactarium?rev=38eb3bc68b94d6b8ba26598144e926ea9dc39a18#38eb3bc68b94d6b8ba26598144e926ea9dc39a18"
 dependencies = [
  "anyhow",
  "base64",
@@ -2254,7 +2254,7 @@ checksum = "d98f6fed1fde3f8c21bc40a1abb88dd75e67924f9cffc3ef95607bad8017f8e2"
 
 [[package]]
 name = "irminsul"
-version = "0.1.17-T-1"
+version = "0.1.17-T-2"
 dependencies = [
  "anime-game-data",
  "anyhow",
