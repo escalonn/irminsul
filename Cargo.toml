@@ -1,6 +1,6 @@
 [package]
 name = "irminsul"
-version = "0.1.19-T-3"
+version = "0.2.0-T-1"
 authors = ["Konkers <konkers@konkers.net>"]
 edition = "2024"
 include = ["LICENSE-APACHE", "LICENSE-MIT", "**/*.rs", "Cargo.toml"]
@@ -12,7 +12,7 @@ targets = ["x86_64-unknown-linux-gnu", "wasm32-unknown-unknown"]
 
 [dependencies]
 # Keep these in sync with dev-dependencies below
-anime-game-data = { git = "https://github.com/konkers/anime-game-data", rev = "df004591478efaedb995a425256b8ee535e36eee" }
+anime-game-data = { git = "https://github.com/konkers/anime-game-data", rev = "ddef20de96e6364fbb1bddb0c3265d2e4e67e426" }
 flate2 = "1.1.9"
 tokio = { version = "1.47.1", features = [
 	"rt",
@@ -24,7 +24,7 @@ tokio = { version = "1.47.1", features = [
 anyhow = "1.0.99"
 async-trait = "0.1.89"
 async-watcher = "0.3.0"
-auto-artifactarium = { git = "https://github.com/tawan475/auto-artifactarium", rev = "38eb3bc68b94d6b8ba26598144e926ea9dc39a18" }
+auto-artifactarium = { git = "https://github.com/jontyab/auto-artifactarium-taioiislop", rev = "e11612e" }
 base64 = "0.22.1"
 chrono = "0.4.42"
 clap = { version = "4.5.47", features = ["derive"] }
@@ -88,7 +88,7 @@ libc = "0.2.177"
 
 [build-dependencies]
 # Keep these in sync with dependencies above
-anime-game-data = { git = "https://github.com/konkers/anime-game-data", rev = "df004591478efaedb995a425256b8ee535e36eee" }
+anime-game-data = { git = "https://github.com/konkers/anime-game-data", rev = "ddef20de96e6364fbb1bddb0c3265d2e4e67e426" }
 flate2 = "1.1.9"
 tokio = { version = "1.47.1", features = [
 	"rt",
